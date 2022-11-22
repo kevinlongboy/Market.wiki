@@ -1,1 +1,1 @@
-The needs of Market's average users, as told from their perspectives.
+The needs of Market's average user, from their perspective.
