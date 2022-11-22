@@ -4,7 +4,7 @@ _Details on the app's features._
 1. [Shopping Cart/Orders](https://github.com/kevinlongboy/Market/wiki/Features-List/_edit#shopping-cartorders)
 2. [Reviews](https://github.com/kevinlongboy/Market/wiki/Features-List#reviews)
 3. [Future Implementations](https://github.com/kevinlongboy/Market/wiki/Features-List#future-implementations)
-4. [Bonus Features]
+4. [Bonus Features](https://github.com/kevinlongboy/Market/wiki/Features-List#bonus-features)
 
 
 *** 
