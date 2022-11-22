@@ -53,7 +53,7 @@ _As an unregistered and unauthorized user, I would like an easy to find and clea
 
 ---
 
-## Shopping Cart
+## Shopping Cart/Orders
 
 ### View Cart 
 _As a logged-in user, I would like to be able to view the contents of my cart_
