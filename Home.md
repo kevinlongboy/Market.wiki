@@ -17,3 +17,6 @@ Pseudo code for the Redux store state.
 
 ## [User Stories](https://github.com/kevinlongboy/Market/wiki/User-Stories)
 The needs of Market's average users, as told from their perspectives.
+
+## [Wireframes](https://github.com/kevinlongboy/Market/wiki/Wireframes)
+Beta sketches of Market's UI.
