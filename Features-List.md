@@ -4,6 +4,7 @@ _Details on the app's features._
 1. [Shopping Cart/Orders](https://github.com/kevinlongboy/Market/wiki/Features-List/_edit#shopping-cartorders)
 2. [Reviews](https://github.com/kevinlongboy/Market/wiki/Features-List#reviews)
 3. [Future Implementations](https://github.com/kevinlongboy/Market/wiki/Features-List#future-implementations)
+4. [Bonus Features]
 
 
 *** 
@@ -50,3 +51,19 @@ _Registries_ feature will allow Users the ability to create a wishlist of items 
 * Users will be able to view their own Registries.
 * Users will be able to view all other Registries created by other users. 
 * Users will be able to delete any of their own Registries.
+
+
+--- 
+
+## Bonus Features
+
+### Advanced Search
+* Users will be able to filter through the selection of products based on keywords
+* Users will be able to filter through the selection of products based on departments
+* Users will be able to filter through the selection of products based on a product's attributes, such as price and ratings 
+
+
+### Location
+* Users will be able to search store locations and set their preferred shopping destination
+* Users will be able to search store locations and update their preferred shopping destination
+* Users will be able remove their preferred shopping destination
