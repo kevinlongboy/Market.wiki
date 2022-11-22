@@ -3,9 +3,9 @@ _The needs of Market's average user, from their perspective._
 ---
 
 ## Contents
-1. [Users] 
-2. [Shopping Cart/Orders](https://github.com/kevinlongboy/Market/wiki/Features-List/_edit#shopping-cartorders)
-2. [Reviews](https://github.com/kevinlongboy/Market/wiki/Features-List#reviews)
+1. [Users](https://github.com/kevinlongboy/Market/wiki/User-Stories#users)
+2. [Shopping Cart/Orders](https://github.com/kevinlongboy/Market/wiki/User-Stories#shopping-cart)
+3. [Reviews](https://github.com/kevinlongboy/Market/wiki/User-Stories#reviews)
 
 ---
 
