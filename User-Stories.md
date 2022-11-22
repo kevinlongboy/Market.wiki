@@ -4,7 +4,7 @@ _The needs of Market's average user, from their perspective._
 
 ## Contents
 1. [Users](https://github.com/kevinlongboy/Market/wiki/User-Stories#users)
-2. [Shopping Cart/Orders](https://github.com/kevinlongboy/Market/wiki/User-Stories#shopping-cart)
+2. [Shopping Cart/Orders](https://github.com/kevinlongboy/Market/wiki/User-Stories#shopping-cartorders)
 3. [Reviews](https://github.com/kevinlongboy/Market/wiki/User-Stories#reviews)
 
 ---
