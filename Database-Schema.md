@@ -1,0 +1,1 @@
+Schema of the SQLite3 database.
