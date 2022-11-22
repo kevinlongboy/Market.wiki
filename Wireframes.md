@@ -1,9 +1,14 @@
 _Beta sketches of Market's UI._
 
 ## Contents
-1. [Spots](https://github.com/kevinlongboy/AirBnB/wiki/Features-List#spots)
-2. [Reviews](https://github.com/kevinlongboy/AirBnB/wiki/Features-List#reviews)
-3. [Future Features](https://github.com/kevinlongboy/AirBnB/wiki/Features-List#future-features)
+1. [Landing](https://github.com/kevinlongboy/Market/wiki/Wireframes#landing)
+2. [Login](https://github.com/kevinlongboy/Market/wiki/Wireframes#login)
+3. [Sign-up](https://github.com/kevinlongboy/Market/wiki/Wireframes#sign-up)
+4. [Account](https://github.com/kevinlongboy/Market/wiki/Wireframes#account)
+5. [Cart](https://github.com/kevinlongboy/Market/wiki/Wireframes#cart)
+6. [Checkout](https://github.com/kevinlongboy/Market/wiki/Wireframes#checkout)
+7. [Product Page](https://github.com/kevinlongboy/Market/wiki/Wireframes#product-page)
+8. [Review Form](https://github.com/kevinlongboy/Market/wiki/Wireframes#review-form)
 
 
 ---
