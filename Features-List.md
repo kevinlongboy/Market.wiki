@@ -1,14 +1,14 @@
 _Details on the app's features._
 
 ## Contents
-1. [Shopping Cart](https://github.com/kevinlongboy/Market/wiki/Features-List#shopping-cart)
+1. [Shopping Cart/Orders](https://github.com/kevinlongboy/Market/wiki/Features-List/_edit#shopping-cartorders)
 2. [Reviews](https://github.com/kevinlongboy/Market/wiki/Features-List#reviews)
 3. [Future Implementations](https://github.com/kevinlongboy/Market/wiki/Features-List#future-implementations)
 
 
 *** 
 
-## Shopping Cart
+## Shopping Cart/Orders
 
 _Shopping Cart_ feature allows users the ability to ... shop of course! Who doesn't need a little retail therapy?
 * Users are able to view all items available for purchase, as well as the the item's details.
