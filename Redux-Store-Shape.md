@@ -1,1 +1,1 @@
-Pseudo code for the Redux store state.
+_Pseudo code for the Redux store state._
