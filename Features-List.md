@@ -43,7 +43,7 @@ _Favorites_ feature will allow Users the ability to keep track of their favorite
 
 ### Registries
 
-_Registries_ feature will allow Users the ability to create a wishlist of items they'd like to receive for a special occasion.
+_Registries_ feature will allow Users the ability to create a wishlist of items they'd like to be gifted for a special occasion.
 * Users will be able to create any number of Registries. 
 * Users will be able to add items to any of their own Registries.
 * Users will be able to remove items from any of their own Registries.
