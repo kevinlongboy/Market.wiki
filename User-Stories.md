@@ -101,7 +101,7 @@ _As a logged-in user, I would like to be able to modify any reviews I have writt
   * I can see all of the reviews I've posted in the past
     * Then click on "Edit Review" to update the rating and comments I've shared about the product previously
 
-### Delete Review
+### Delete Reviews
 _As a logged-in user, I would like to be able to delete any reviews I have written in the past_
 * When I am in my 'Account' page
   * I can see all of the reviews I've posted in the past
