@@ -74,10 +74,19 @@ _Beta sketches of Market's UI._
 
 ---
 
+## Department Page
+
+<div align="center">
+<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/10-department-page.png" width="700">
+</div>
+
+
+---
+
 ## Product Page
 
 <div align="center">
-<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/10-product-page.png" width="700">
+<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/11-product-page.png" width="700">
 </div>
 
 
@@ -86,7 +95,7 @@ _Beta sketches of Market's UI._
 ## Review Form
 
 <div align="center">
-<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/11-review-form.png" width="700">
+<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/12-review-form.png" width="700">
 </div>
 
 ---
