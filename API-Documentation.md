@@ -72,7 +72,7 @@ _Logs in a current user with valid credentials and returns the current user's in
 >   - Body:
 >     ```json
 >     {
->       "email": "john.smith@gmail.com",
+>       "email": "demo@email.io"
 >       "password": "secret password"
 >     }
 >     ```
@@ -84,9 +84,9 @@ _Logs in a current user with valid credentials and returns the current user's in
 >     ```json
 >     {
 >       "id": 1,
->       "firstName": "John",
->       "lastName": "Smith",
->       "email": "john.smith@gmail.com",
+>       "firstName": "Smart",
+>       "lastName": "Shopper",
+>       "email": "demo@email.io"
 >       "token": ""
 >     }
 >     ```
@@ -131,9 +131,9 @@ user's information._
 >   - Body:
 >     ```json
 >     {
->       "firstName": "John",
->       "lastName": "Smith",
->       "email": "john.smith@gmail.com",
+>       "firstName": "Smart",
+>       "lastName": "Shopper",
+>       "email": "demo@email.io"
 >       "password": "secret password"
 >     }
 >     ```
@@ -145,9 +145,9 @@ user's information._
 >     ```json
 >     {
 >       "id": 1,
->       "firstName": "John",
->       "lastName": "Smith",
->       "email": "john.smith@gmail.com",
+>       "firstName": "Smart",
+>       "lastName": "Shopper",
+>       "email": "demo@email.io"
 >       "token": ""
 >     }
 >     ```
