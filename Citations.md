@@ -27,7 +27,7 @@ _Werk_
 * [Counting Characters](https://www.countingcharacters.com/): browser extension used to count characters in a given string
 * [Image Color Finder](https://imagecolorfinder.com/): used to find the exact color code for any given element on a webpage
 * [ezGIF](https://ezgif.com/webp-to-gif): used to convert .webp files to .gif
-
+* [CityPNG](https://www.citypng.com/): resource for transparent icons and logos
 
 ***
 
