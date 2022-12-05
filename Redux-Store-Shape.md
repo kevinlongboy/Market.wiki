@@ -91,6 +91,7 @@ const store = {
                     departmentId: Number,
                     productId: Number,
                     name: String,
+                    brand: String
                     price: Number,
                     description: String,
                     previewImage: String,
@@ -116,6 +117,7 @@ const store = {
                         id: Number,
                         departmentId: Number,
                         name: String,
+                        brand: String,
                         price: Number,
                         description: String,
                         previewImage: String,
