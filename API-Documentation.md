@@ -189,6 +189,36 @@ user's information._
 
 ## Departments
 
+### Get All Departments
+_Return a list of all the departments_
+
+> - Require Authentication: true
+> - Request
+>   - Method: GET
+>   - URL: /api/session
+>   - Body: none
+> - Successful Response
+>   - Status Code: 200
+>   - Headers:
+>     - Content-Type: application/json
+>   - Body:
+>     ```json
+>       "Departments": [
+>           {
+>               "id": 1,
+>               "name": "Department name",
+>               "url": "https://kl-market.herokuapp.com/",
+>           }
+>       ]
+>     ```
+
+
+
+### Get All Products in a Department
+
+
+
+
 <br>
 <br>
 
