@@ -8,7 +8,6 @@ _API routes used to interact with the database._
 3. [Orders](https://github.com/kevinlongboy/Market/wiki/API-Documentation#orders)
 3. [Reviews](https://github.com/kevinlongboy/Market/wiki/API-Documentation#reviews)
 
-
 <br>
 <br>
 
@@ -792,7 +791,6 @@ _Delete an existing review._
 >     }
 >     ```
 > - Error response: Couldn't find a Review with the specified id
-
 >   - Status Code: 404
 >   - Headers:
 >     - Content-Type: application/json
