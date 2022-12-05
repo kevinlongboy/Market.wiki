@@ -9,7 +9,6 @@ _API routes used to interact with the database._
 3. [Reviews](https://github.com/kevinlongboy/Market/wiki/API-Documentation#reviews)
 
 <br>
-<br>
 
 ---
 
