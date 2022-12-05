@@ -348,7 +348,6 @@ _Returns all the reviews that belong to a product specified by id._
 >   - Headers:
 >     - Content-Type: application/json
 >   - Body:
-
 >     ```json
 >     {
 >       "message": "Product couldn't be found",
@@ -600,7 +599,6 @@ _Returns all the orders owned (created) by the current user._
 >               "price": 2.89,
 >               "description": "You can breathe confidently...",
 >               "previewImage": "https://kl-market.herokuapp.com/",
->               },
 >             }
 >           ],
 >         }
@@ -649,7 +647,6 @@ _Creates and returns a new order._
 >               "price": 2.89,
 >               "description": "You can breathe confidently...",
 >               "previewImage": "https://kl-market.herokuapp.com/",
->               },
 >             }
 >           ],
 >       }
