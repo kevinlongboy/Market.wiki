@@ -190,7 +190,7 @@ user's information._
 ## Departments
 
 ### Get all Departments
-Returns all the Departments.
+_Returns all the Departments._
 
 > - Require Authentication: false
 > - Request
@@ -217,7 +217,7 @@ Returns all the Departments.
 <br>
 
 ### Get all Products by a Department's id
-Returns all the products that belong to a department specified by id.
+_Returns all the products that belong to a department specified by id._
 
 > - Require Authentication: false
 > - Request
@@ -300,7 +300,6 @@ _Returns the details of a spot specified by its id._
 >   - Headers:
 >     - Content-Type: application/json
 >   - Body:
-
 >     ```json
 >     {
 >       "message": "Product couldn't be found",
@@ -414,7 +413,6 @@ _Create and return a new review for a product specified by id._
 >   - Headers:
 >     - Content-Type: application/json
 >   - Body:
-
 >     ```json
 >     {
 >       "message": "Product couldn't be found",
@@ -432,6 +430,7 @@ _Create and return a new review for a product specified by id._
 >       "statusCode": 403
 >     }
 >     ```
+
 <br>
 <br>
 
@@ -440,7 +439,7 @@ _Create and return a new review for a product specified by id._
 ## Cart
 
 ### Get all Products in the Current User's Cart
-Return all the products in the current user's cart.
+_Return all the products in the current user's cart._
 
 > - Require Authentication: true
 > - Request
@@ -466,7 +465,6 @@ Return all the products in the current user's cart.
 >           "price": 2.89,
 >           "description": "You can breathe confidently...",
 >           "previewImage": "https://kl-market.herokuapp.com/",
->           },
 >         }
 >       ]
 >     }
@@ -475,102 +473,94 @@ Return all the products in the current user's cart.
 <br>
 
 ### Add an Item to the Current User's Cart
-Add an item to the current user's cart
-- Require Authentication: true
-- Request
-  - Method: POST
-  - URL: /api/cart/
-  - Headers:
-    - Content-Type: application/json
-  - Body:
+_Add an item to the current user's cart_
 
-    ```json
-    {
-      "productId": 1
-    }
-    ```
-- Successful Response
-  - Status Code: 201
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "id": 1,
-      "departmentId": 1,
-      "name": "Colgate Max Fresh Toothpaste...",
-      "brand": "Colgate",
-      "price": 2.89,
-      "description": "You can breathe confidently...",
-      "previewImage": "https://kl-market.herokuapp.com/",
-    }
-    ```
-- Error Response: Body validation errors
-
-  - Status Code: 400
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "message": "Validation error",
-      "statusCode": 400,
-      "errors": {
-        "productId": "Product ID required",
-      }
-    }
-    ```
-- Error response: Couldn't find a Product with the specified id
-
-  - Status Code: 404
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "message": "Product couldn't be found",
-      "statusCode": 404
-    }
-    ```
+> - Require Authentication: true
+> - Request
+>   - Method: POST
+>   - URL: /api/cart/
+>   - Headers:
+>     - Content-Type: application/json
+>   - Body:
+>     ```json
+>     {
+>       "productId": 1
+>     }
+>     ```
+> - Successful Response
+>   - Status Code: 201
+>   - Headers:
+>     - Content-Type: application/json
+>   - Body:
+>     ```json
+>     {
+>       "id": 1,
+>       "departmentId": 1,
+>       "name": "Colgate Max Fresh Toothpaste...",
+>       "brand": "Colgate",
+>       "price": 2.89,
+>       "description": "You can breathe confidently...",
+>       "previewImage": "https://kl-market.herokuapp.com/",
+>     }
+>     ```
+> - Error Response: Body validation errors
+>   - Status Code: 400
+>   - Headers:
+>     - Content-Type: application/json
+>   - Body:
+>     ```json
+>     {
+>       "message": "Validation error",
+>       "statusCode": 400,
+>       "errors": {
+>         "productId": "Product ID required",
+>       }
+>     }
+>     ```
+> - Error response: Couldn't find a Product with the specified id
+>   - Status Code: 404
+>   - Headers:
+>     - Content-Type: application/json
+>   - Body:
+>     ```json
+>     {
+>       "message": "Product couldn't be found",
+>       "statusCode": 404
+>     }
+>     ```
 
 <br>
 
 ### Remove an Item from the Current User's Cart
-Remove an item from the current user's cart
+_Remove an item from the current user's cart_
 
-- Require Authentication: true
-- Require proper authorization: Product must belong to the current user
-- Request
-  - Method: DELETE
-  - URL: /api/cart/:cartId
-  - Body: none
-- Successful Response
-  - Status Code: 200
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "message": "Successfully deleted",
-      "statusCode": 200
-    }
-    ```
-- Error response: Couldn't find a Product with the specified id
-
-  - Status Code: 404
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "message": "Cart item couldn't be found",
-      "statusCode": 404
-    }
+> - Require Authentication: true
+> - Require proper authorization: Product must belong to the current user
+> - Request
+>   - Method: DELETE
+>   - URL: /api/cart/:cartId
+>   - Body: none
+> - Successful Response
+>   - Status Code: 200
+>   - Headers:
+>     - Content-Type: application/json
+>   - Body:
+>     ```json
+>     {
+>       "message": "Successfully deleted",
+>       "statusCode": 200
+>     }
+>     ```
+> - Error response: Couldn't find a Product with the specified id
+>   - Status Code: 404
+>   - Headers:
+>     - Content-Type: application/json
+>   - Body:
+>     ```json
+>     {
+>       "message": "Cart item couldn't be found",
+>       "statusCode": 404
+>     }
 
 <br>
 <br>
@@ -580,113 +570,106 @@ Remove an item from the current user's cart
 ## Orders
 
 ### Get all Orders owned by the Current User
-Returns all the orders owned (created) by the current user.
+_Returns all the orders owned (created) by the current user._
 
-- Require Authentication: true
-- Request
-
-  - Method: GET
-  - URL: /api/orders/
-  - Body: none
-- Successful Response
-
-  - Status Code: 200
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "Orders": [
-        {
-          "id": 1,
-          "userId": 1,
-          "status": "Fulfilled",
-          "total": 5.00,
-          "createdAt": "2021-11-19 20:39:36",
-          "Products": [
-            {
-              "id": 1,
-              "departmentId": 1,
-              "name": "Colgate Max Fresh Toothpaste...",
-              "brand": "Colgate",
-              "price": 2.89,
-              "description": "You can breathe confidently...",
-              "previewImage": "https://kl-market.herokuapp.com/",
-              },
-            }
-          ],
-        }
-      ]
-    }
-    ```
+> - Require Authentication: true
+> - Request
+>   - Method: GET
+>   - URL: /api/orders/
+>   - Body: none
+> - Successful Response
+>   - Status Code: 200
+>   - Headers:
+>     - Content-Type: application/json
+>   - Body:
+>     ```json
+>     {
+>       "Orders": [
+>         {
+>           "id": 1,
+>           "userId": 1,
+>           "status": "Fulfilled",
+>           "total": 5.00,
+>           "createdAt": "2021-11-19 20:39:36",
+>           "Products": [
+>             {
+>               "id": 1,
+>               "departmentId": 1,
+>               "name": "Colgate Max Fresh Toothpaste...",
+>               "brand": "Colgate",
+>               "price": 2.89,
+>               "description": "You can breathe confidently...",
+>               "previewImage": "https://kl-market.herokuapp.com/",
+>               },
+>             }
+>           ],
+>         }
+>       ]
+>     }
+>     ```
 
 <br>
 
 ### Create an Order
-Creates and returns a new orderr.
+_Creates and returns a new order._
 
-- Require Authentication: true
-- Request
-  - Method: POST
-  - URL: /api/orders
-  - Headers:
-    - Content-Type: application/json
-  - Body:
+> - Require Authentication: true
+> - Request
+>   - Method: POST
+>   - URL: /api/orders
+>   - Headers:
+>     - Content-Type: application/json
+>   - Body:
+>     ```json
+>     "total": 5,
+>     "Products" : [
+>       {
+>         "id": 1,
+>       }
+>     ]
+>     ```
+> - Successful Response
+>   - Status Code: 201
+>   - Headers:
+>     - Content-Type: application/json
+>   - Body:
+>     ```json
+>     {
+>       "id": 1,
+>       "userId": 1,
+>       "status": "Fulfilled",
+>       "total": 5.00,
+>       "createdAt": "2021-11-19 20:39:36",
+>           "Products": [
+>             {
+>               "id": 1,
+>               "departmentId": 1,
+>               "name": "Colgate Max Fresh Toothpaste...",
+>               "brand": "Colgate",
+>               "price": 2.89,
+>               "description": "You can breathe confidently...",
+>               "previewImage": "https://kl-market.herokuapp.com/",
+>               },
+>             }
+>           ],
+>       }
+>     ```
+> - Error Response: Body validation error
+>   - Status Code: 400
+>   - Headers:
+>     - Content-Type: application/json
+>   - Body:
+>     ```json
+>     {
+>       "message": "Validation Error",
+>       "statusCode": 400,
+>       "errors": {
+>         "total": "Total is required",
+>         "Products": "Products is required",
+>       }
+>     }
+>     ```
 
-    ```json
-    "total": 5,
-    "Products" : [
-      {
-        "id": 1,
-      }
-    ]
-    ```
-- Successful Response
-  - Status Code: 201
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "id": 1,
-      "userId": 1,
-      "status": "Fulfilled",
-      "total": 5.00,
-      "createdAt": "2021-11-19 20:39:36",
-          "Products": [
-            {
-              "id": 1,
-              "departmentId": 1,
-              "name": "Colgate Max Fresh Toothpaste...",
-              "brand": "Colgate",
-              "price": 2.89,
-              "description": "You can breathe confidently...",
-              "previewImage": "https://kl-market.herokuapp.com/",
-              },
-            }
-          ],
-      }
-    ```
-
-- Error Response: Body validation error
-
-  - Status Code: 400
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "message": "Validation Error",
-      "statusCode": 400,
-      "errors": {
-        "total": "Total is required",
-        "Products": "Products is required",
-      }
-    }
-    ```
 <br>
 <br>
 
@@ -696,147 +679,130 @@ Creates and returns a new orderr.
 ## Reviews
 
 ### Get all Reviews of the Current User
-Returns all the reviews written by the current user.
+_Returns all the reviews written by the current user._
 
-- Require Authentication: true
-- Request
-
-  - Method: GET
-  - URL: /api/reviews/current
-  - Body: none
-
-- Successful Response
-
-  - Status Code: 200
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "Reviews": [
-        {
-          "id": 1,
-          "productId": 1,
-          "userId": 1,
-          "title": "Sample title",
-          "description": "Sample description",
-          "rating": 5,
-          "createdAt": "2021-11-19 20:39:36",
-          "updatedAt": "2021-11-19 20:39:36",
-          },
-          "Product": {
-              "id": 1,
-              "departmentId": 1,
-              "name": "Colgate Max Fresh Toothpaste...",
-              "brand": "Colgate",
-              "price": 2.89,
-              "description": "You can breathe confidently...",
-              "previewImage": "https://kl-market.herokuapp.com/",
-          },
-        }
-      ]
-    }
-    ```
+> - Require Authentication: true
+> - Request
+>   - Method: GET
+>   - URL: /api/reviews/current
+>   - Body: none
+> - Successful Response
+>   - Status Code: 200
+>   - Headers:
+>     - Content-Type: application/json
+>   - Body:
+>     ```json
+>     {
+>       "Reviews": [
+>         {
+>           "id": 1,
+>           "productId": 1,
+>           "userId": 1,
+>           "title": "Sample title",
+>           "description": "Sample description",
+>           "rating": 5,
+>           "createdAt": "2021-11-19 20:39:36",
+>           "updatedAt": "2021-11-19 20:39:36",
+>           },
+>           "Product": {
+>               "id": 1,
+>               "departmentId": 1,
+>               "name": "Colgate Max Fresh Toothpaste...",
+>               "brand": "Colgate",
+>               "price": 2.89,
+>               "description": "You can breathe confidently...",
+>               "previewImage": "https://kl-market.herokuapp.com/",
+>           },
+>         }
+>       ]
+>     }
+>     ```
 
 <br>
 
 ### Edit a Review
 Update and return an existing review.
 
-- Require Authentication: true
-- Require proper authorization: Review must belong to the current user
-- Request
-
-  - Method: PUT
-  - URL: /api/reviews/:reviewId
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "title": "Sample title",
-      "description": "Sample description",
-      "rating": 5,
-    }
-    ```
-- Successful Response
-  - Status Code: 200
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "id": 1,
-      "productId": 1,
-      "userId": 1,
-      "title": "Sample title",
-      "description": "Sample description",
-      "rating": 5,
-      "createdAt": "2021-11-19 20:39:36",
-      "updatedAt": "2021-11-19 20:39:36",
-    }
-    ```
-- Error Response: Body validation errors
-  - Status Code: 400
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "message": "Validation error",
-      "statusCode": 400,
-      "errors": {
-        "title": "Title is required",
-        "description": "Description is required",
-        "rating": "Rating is required",
-      }
-    }
-    ```
+> - Require Authentication: true
+> - Require proper authorization: Review must belong to the current user
+> - Request
+>   - Method: PUT
+>   - URL: /api/reviews/:reviewId
+>   - Headers:
+>     - Content-Type: application/json
+>   - Body:
+>     ```json
+>     {
+>       "title": "Sample title",
+>       "description": "Sample description",
+>       "rating": 5,
+>     }
+>     ```
+> - Successful Response
+>   - Status Code: 200
+>   - Headers:
+>     - Content-Type: application/json
+>   - Body:
+>     ```json
+>     {
+>       "id": 1,
+>       "productId": 1,
+>       "userId": 1,
+>       "title": "Sample title",
+>       "description": "Sample description",
+>       "rating": 5,
+>       "createdAt": "2021-11-19 20:39:36",
+>       "updatedAt": "2021-11-19 20:39:36",
+>     }
+>     ```
+> - Error Response: Body validation errors
+>   - Status Code: 400
+>   - Headers:
+>     - Content-Type: application/json
+>   - Body:
+>     ```json
+>     {
+>       "message": "Validation error",
+>       "statusCode": 400,
+>       "errors": {
+>         "title": "Title is required",
+>         "description": "Description is required",
+>         "rating": "Rating is required",
+>       }
+>     }
+>     ```
 
 <br>
 
 ### Delete a Review
-Delete an existing review.
+_Delete an existing review._
 
-- Require Authentication: true
-- Require proper authorization: Review must belong to the current user
-- Request
+> - Require Authentication: true
+> - Require proper authorization: Review must belong to the current user
+> - Request
+>   - Method: DELETE
+>   - URL: /api/reviews/:reviewId
+>   - Body: none
+> - Successful Response
+>   - Status Code: 200
+>   - Headers:
+>     - Content-Type: application/json
+>   - Body:
+>     ```json
+>     {
+>       "message": "Successfully deleted",
+>       "statusCode": 200
+>     }
+>     ```
+> - Error response: Couldn't find a Review with the specified id
 
-  - Method: DELETE
-  - URL: /api/reviews/:reviewId
-  - Body: none
-
-- Successful Response
-
-  - Status Code: 200
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "message": "Successfully deleted",
-      "statusCode": 200
-    }
-    ```
-
-- Error response: Couldn't find a Review with the specified id
-
-  - Status Code: 404
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "message": "Review couldn't be found",
-      "statusCode": 404
-    }
-    ```
-
-<br>
-<br>
+>   - Status Code: 404
+>   - Headers:
+>     - Content-Type: application/json
+>   - Body:
+>     ```json
+>     {
+>       "message": "Review couldn't be found",
+>       "statusCode": 404
+>     }
+>     ```
