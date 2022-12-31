@@ -10,7 +10,7 @@ _Beta sketches of Market's UI._
 7. [Department Page](https://github.com/kevinlongboy/Market/wiki/Wireframes#department-page)
 8. [Product Page](https://github.com/kevinlongboy/Market/wiki/Wireframes#product-page)
 9. [Review Form](https://github.com/kevinlongboy/Market/wiki/Wireframes#review-form)
-10. [Favorites]
+10. [Favorites](https://github.com/kevinlongboy/Market/wiki/Wireframes#favorites)
 
 
 ---
