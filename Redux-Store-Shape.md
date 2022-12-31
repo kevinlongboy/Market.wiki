@@ -179,7 +179,7 @@ const store = {
                 }
             }
         }
-    }
+    },
 
 
     // SLICE 7
