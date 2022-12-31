@@ -5,8 +5,9 @@ _API routes used to interact with the database._
 2. [Departments](https://github.com/kevinlongboy/Market/wiki/API-Documentation#departments)
 3. [Products](https://github.com/kevinlongboy/Market/wiki/API-Documentation#products)
 4. [Cart](https://github.com/kevinlongboy/Market/wiki/API-Documentation#cart)
-3. [Orders](https://github.com/kevinlongboy/Market/wiki/API-Documentation#orders)
-3. [Reviews](https://github.com/kevinlongboy/Market/wiki/API-Documentation#reviews)
+5. [Orders](https://github.com/kevinlongboy/Market/wiki/API-Documentation#orders)
+6. [Reviews](https://github.com/kevinlongboy/Market/wiki/API-Documentation#reviews)
+7. [Favorites](https://github.com/kevinlongboy/Market/wiki/API-Documentation#favorites)
 
 ---
 
@@ -936,6 +937,6 @@ _Remove an item from the current user's favorites_
 >   - Body:
 >     ```json
 >     {
->       "message": "Cart item couldn't be found",
+>       "message": "Favorite item couldn't be found",
 >       "statusCode": 404
 >     }
