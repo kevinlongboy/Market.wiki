@@ -3,6 +3,7 @@ _Pseudo code for the Redux store state._
 ```js
 const store = {
 
+
     // SLICE 1
     session: {
 
@@ -17,6 +18,7 @@ const store = {
             token: String,
         }
     },
+
 
     // SLICE 2
     departments: {
@@ -51,6 +53,7 @@ const store = {
         },
     },
 
+
     // SLICE 3
     products: {
 
@@ -78,6 +81,7 @@ const store = {
         }
     },
 
+
     // SLICE 4
     cart: {
 
@@ -99,6 +103,7 @@ const store = {
             ]
         }
     },
+
 
     // SLICE 5
     orders: {
@@ -126,6 +131,7 @@ const store = {
             }
         },
     },
+
 
     // SLICE 6
     reviews: {
@@ -174,5 +180,27 @@ const store = {
             }
         }
     }
+
+
+    // SLICE 7
+    favorites: {
+
+        // Branch A
+        allProductsByUser: {
+            userId: Number,
+            Products: [
+                {
+                    favoriteId: Number,
+                    departmentId: Number,
+                    productId: Number,
+                    name: String,
+                    brand: String,
+                    price: Number,
+                    description: String,
+                    previewImage: String,
+                },
+            ]
+        }
+    },
 }
 ```
