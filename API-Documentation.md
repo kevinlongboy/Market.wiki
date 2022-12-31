@@ -798,3 +798,144 @@ _Delete an existing review._
 >       "statusCode": 404
 >     }
 >     ```
+
+<br>
+<br>
+
+---
+
+## Favorites
+
+### Get all Favorites Products of the Current User
+_Return all the favorite products of the current user._
+
+> - Require Authentication: true
+> - Request
+>   - Method: GET
+>   - URL: /api/favorites
+>   - Body: none
+> - Successful Response
+>   - Status Code: 200
+>   - Headers:
+>     - Content-Type: application/json
+>   - Body:
+>     ```json
+>     {
+>       "userId": 1,
+>       "Products": [
+>         {
+>           "favoriteId": 1,
+>           "departmentId": 1,
+>           "productId": 1,
+>           "name": "Colgate Max Fresh Toothpaste...",
+>           "brand": "Colgate",
+>           "price": 2.89,
+>           "description": "You can breathe confidently...",
+>           "previewImage": "https://kl-market.herokuapp.com/",
+>         }
+>       ]
+>     }
+>     ```
+
+<br>
+
+### Add an Item to the Current User's Favorites
+_Add an item to the current user's favorites_
+
+> - Require Authentication: true
+> - Request
+>   - Method: POST
+>   - URL: /api/favorites
+>   - Headers:
+>     - Content-Type: application/json
+>   - Body:
+>     ```json
+>     {
+>       "productId": 1
+>     }
+>     ```
+> - Successful Response
+>   - Status Code: 201
+>   - Headers:
+>     - Content-Type: application/json
+>   - Body:
+>     ```json
+>     {
+>       "id": 1,
+>       "departmentId": 1,
+>       "name": "Colgate Max Fresh Toothpaste...",
+>       "brand": "Colgate",
+>       "price": 2.89,
+>       "description": "You can breathe confidently...",
+>       "previewImage": "https://kl-market.herokuapp.com/",
+>     }
+>     ```
+> - Error Response: Body validation errors
+>   - Status Code: 400
+>   - Headers:
+>     - Content-Type: application/json
+>   - Body:
+>     ```json
+>     {
+>       "message": "Validation error",
+>       "statusCode": 400,
+>       "errors": {
+>         "productId": "Product ID required",
+>       }
+>     }
+>     ```
+> - Error response: Couldn't find a Product with the specified id
+>   - Status Code: 404
+>   - Headers:
+>     - Content-Type: application/json
+>   - Body:
+>     ```json
+>     {
+>       "message": "Product couldn't be found",
+>       "statusCode": 404
+>     }
+>     ```
+> - Error response: Product is already a favorite
+>   - Status Code: 400
+>   - Headers:
+>     - Content-Type: application/json
+>   - Body:
+>     ```json
+>     {
+>       "message": "Product is already a favorite",
+>       "statusCode": 400
+>     }
+>     ```
+
+<br>
+
+### Remove an Item from the Current User's Favorites
+_Remove an item from the current user's favorites_
+
+> - Require Authentication: true
+> - Require proper authorization: Product must belong to the current user
+> - Request
+>   - Method: DELETE
+>   - URL: /api/favorites/:favoriteId
+>   - Body: none
+> - Successful Response
+>   - Status Code: 200
+>   - Headers:
+>     - Content-Type: application/json
+>   - Body:
+>     ```json
+>     {
+>       "message": "Successfully deleted",
+>       "statusCode": 200
+>     }
+>     ```
+> - Error response: Couldn't find a Product with the specified id
+>   - Status Code: 404
+>   - Headers:
+>     - Content-Type: application/json
+>   - Body:
+>     ```json
+>     {
+>       "message": "Cart item couldn't be found",
+>       "statusCode": 404
+>     }
