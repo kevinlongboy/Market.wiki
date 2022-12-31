@@ -107,4 +107,21 @@ _Beta sketches of Market's UI._
 <img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/09-review-form.png" width="700">
 </div>
 
+
+---
+
+## Favorites
+
+### Empty
+
+<div align="center">
+<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/10-favorites-empty.png" width="700">
+</div>
+
+### Full
+<div align="center">
+<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/10-favorites.png" width="700">
+</div>
+
+
 ---
