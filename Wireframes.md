@@ -17,7 +17,7 @@ _Beta sketches of Market's UI._
 
 ## Landing
 <div align="center">
-<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/00-landing.png" width="700">
+<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/01-landing.png" width="700">
 </div>
 
 
@@ -26,7 +26,7 @@ _Beta sketches of Market's UI._
 ## Login
 
 <div align="center">
-<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/01-login.png" width="700">
+<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/02-login.png" width="700">
 </div>
 
 
@@ -35,7 +35,7 @@ _Beta sketches of Market's UI._
 ## Sign-up
 
 <div align="center">
-<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/02-sign-up.png" width="700">
+<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/03-sign-up.png" width="700">
 </div>
 
 
@@ -46,13 +46,13 @@ _Beta sketches of Market's UI._
 ### Orders
 
 <div align="center">
-<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/05-account-orders.png" width="700">
+<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/04-account-orders.png" width="700">
 </div>
 
 ### Reviews
 
 <div align="center">
-<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/06-account-reviews.png" width="700">
+<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/04-account-reviews.png" width="700">
 </div>
 
 
@@ -60,8 +60,15 @@ _Beta sketches of Market's UI._
 
 ## Cart
 
+### Empty
+
 <div align="center">
-<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/07-cart.png" width="700">
+<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/05-cart-empty.png" width="700">
+</div>
+
+### Full
+<div align="center">
+<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/05-cart.png" width="700">
 </div>
 
 
@@ -70,7 +77,7 @@ _Beta sketches of Market's UI._
 ## Checkout
 
 <div align="center">
-<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/09-checkout.png" width="700">
+<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/06-checkout.png" width="700">
 </div>
 
 
@@ -79,7 +86,7 @@ _Beta sketches of Market's UI._
 ## Department Page
 
 <div align="center">
-<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/10-department-page.png" width="700">
+<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/07-department-page.png" width="700">
 </div>
 
 
@@ -88,7 +95,7 @@ _Beta sketches of Market's UI._
 ## Product Page
 
 <div align="center">
-<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/11-product-page.png" width="700">
+<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/08-product-page.png" width="700">
 </div>
 
 
@@ -97,7 +104,7 @@ _Beta sketches of Market's UI._
 ## Review Form
 
 <div align="center">
-<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/12-review-form.png" width="700">
+<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/09-review-form.png" width="700">
 </div>
 
 ---
