@@ -50,7 +50,7 @@ _Returns the information about the current user that is logged in._
 >       "firstName": "Smart",
 >       "lastName": "Shopper",
 >       "email": "demo@email.io"
->       "username": "ShopperShopper",
+>       "username": "SmartShopper",
 >       "url": "https://www.appacademy.io/",
 >     }
 >     ```
