@@ -60,13 +60,13 @@ _Beta sketches of Market's UI._
 
 ## Cart
 
-### Empty
+### No Contents
 
 <div align="center">
 <img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/05-cart-empty.png" width="700">
 </div>
 
-### Full
+### Contents
 <div align="center">
 <img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/05-cart.png" width="700">
 </div>
