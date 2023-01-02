@@ -112,13 +112,13 @@ _Beta sketches of Market's UI._
 
 ## Favorites Page
 
-### Empty
+### No Contents
 
 <div align="center">
 <img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/10-favorites-page-empty.png" width="700">
 </div>
 
-### Full
+### Contents
 <div align="center">
 <img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/10-favorites-page.png" width="700">
 </div>
@@ -128,13 +128,13 @@ _Beta sketches of Market's UI._
 
 ## Cart Favorites
 
-### Empty
+### No Contents
 
 <div align="center">
 <img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/11-cart-favorites-empty.png" width="700">
 </div>
 
-### Full
+### Contents
 <div align="center">
 <img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/11-cart-favorites.png" width="700">
 </div>
