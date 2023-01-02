@@ -110,17 +110,33 @@ _Beta sketches of Market's UI._
 
 ---
 
-## Favorites
+## Favorites Page
 
 ### Empty
 
 <div align="center">
-<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/10-favorites-empty.png" width="700">
+<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/10-favorites-page-empty.png" width="700">
 </div>
 
 ### Full
 <div align="center">
-<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/10-favorites.png" width="700">
+<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/10-favorites-page.png" width="700">
+</div>
+
+
+---
+
+## Cart Favorites
+
+### Empty
+
+<div align="center">
+<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/11-cart-favorites-empty.png" width="700">
+</div>
+
+### Full
+<div align="center">
+<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/11-cart-favorites.png" width="700">
 </div>
 
 
