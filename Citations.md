@@ -38,9 +38,10 @@ _There's no "I" in code_
 * [Anthony Lovern](https://www.linkedin.com/in/anthonylovern/') <br>
 * [Hector Crespo](https://www.linkedin.com/in/hector-crespo-b0b5b019a/') <br>
 
-<!--
 ### Colleagues
-* [Brad](https://github.com/DairyDuke)
+* [Matt](https://www.linkedin.com/in/matthew-hutter-2a6620173)
+
+<!--
 * [Chris](https://github.com/cpannella)
 * [Eliza](https://github.com/elizawimberly)
 * [Gary](https://github.com/garydsong)
