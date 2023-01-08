@@ -155,13 +155,13 @@ _Beta sketches of Market's UI._
 ### RedCard
 
 <div align="center">
-<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/13-store-card.png" width="700">
+<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/12-store-card.png" width="700">
 </div>
 
 ### Square
 
 <div align="center">
-<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/14-loyalty-program.png" width="700">
+<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/12-loyalty-program.png" width="700">
 </div>
 
 ---
