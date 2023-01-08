@@ -11,7 +11,7 @@ _Beta sketches of Market's UI._
 8. [Product Page](https://github.com/kevinlongboy/Market/wiki/Wireframes#product-page)
 9. [Review Form](https://github.com/kevinlongboy/Market/wiki/Wireframes#review-form)
 10. [Favorites](https://github.com/kevinlongboy/Market/wiki/Wireframes#favorites)
-
+11. [Dead Links](https://github.com/kevinlongboy/Market/wiki/Wireframes#dead-links)
 
 ---
 
@@ -135,9 +135,32 @@ _Beta sketches of Market's UI._
 </div>
 
 ### Contents
+
 <div align="center">
 <img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/11-cart-favorites.png" width="700">
 </div>
 
+
+---
+
+## Dead Links
+
+### Weekly Ad
+
+<div align="center">
+<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/12-weekly-ad.png" width="700">
+</div>
+
+### RedCard
+
+<div align="center">
+<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/13-store-card.png" width="700">
+</div>
+
+### Square
+
+<div align="center">
+<img src="https://github.com/kevinlongboy/Market/blob/main/images/wireframes/annotated/14-loyalty-program.png" width="700">
+</div>
 
 ---
