@@ -2,8 +2,8 @@ _Details on the app's features._
 
 ## Contents
 
-1. [Shopping Cart](https://github.com/kevinlongboy/Market/wiki/Features-List/_edit#shopping-cart)
-2. [Orders](https://github.com/kevinlongboy/Market/wiki/Features-List/_edit#orders)
+1. [Shopping Cart](https://github.com/kevinlongboy/Market/wiki/Features-List#shopping-cart)
+2. [Orders](https://github.com/kevinlongboy/Market/wiki/Features-List#orders)
 3. [Reviews](https://github.com/kevinlongboy/Market/wiki/Features-List#reviews)
 4. [Favorites](https://github.com/kevinlongboy/Market/wiki/Features-List#favorites)
 5. [Future Implementations](https://github.com/kevinlongboy/Market/wiki/Features-List#future-implementations)
