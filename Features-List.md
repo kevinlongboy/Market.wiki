@@ -30,16 +30,24 @@ _Reviews_ feature allows users the ability share their thoughts on items availab
 * Users are able to delete any review they've previously posted.
 
 
+***
+
+## Favorites
+
+_Favorites_ feature allows Users the ability to keep track of their favorites items. Here's hoping those AirPods go on sale!
+* Users will be able to add an item to their Favorites list.
+* Users will be able to remove an item from their Favorites list.
+* Users will be able to view the contents of their Favorites list.
+
+
 *** 
 
 ## Future Implementations
 
-### Favorites
+### Search
 
-_Favorites_ feature will allow Users the ability to keep track of their favorites items. Here's hoping those AirPods go on sale!
-* Users will be able to add an item to their Favorites list.
-* Users will be able to remove an item from their Favorites list.
-* Users will be able to view the contents of their Favorites list.
+_Favorites_ feature will allow Users to quickly find products that are available on Market. Find what you're looking for?
+* Users will be able to type keywords and phrases in the search bar, on the Secondary Navigation Bar. 
 
 
 ### Registries
